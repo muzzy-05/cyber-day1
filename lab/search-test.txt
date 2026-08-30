@@ -1,1 +1,2 @@
 Git tracks changes
+Day 1 - Git practice
